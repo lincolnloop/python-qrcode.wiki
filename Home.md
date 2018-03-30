@@ -1,6 +1,10 @@
 Welcome to the python-qrcode wiki!
-Sample example to generate QR code 
-`import qrcode
+
+Sample example to generate QR code
+
+ 
+`
+import qrcode
 qr = qrcode.QRCode(
     version=1,
     error_correction=qrcode.constants.ERROR_CORRECT_L,
@@ -14,4 +18,5 @@ img = qr.make_image(fill_color="black", back_color="white")
 
 #img.show()
 
-img.save('abc1.png')`
+img.save('abc1.png')
+`
