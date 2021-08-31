@@ -1,6 +1,6 @@
 Welcome to the python-qrcode wiki!
 
-Sample example to generate QR code
+# Sample example to generate QR code
 
  
 ```
@@ -19,9 +19,7 @@ img = qr.make_image(fill_color="black", back_color="white")
 img.save('abc.png')
 
 ```
-### or 
-
-### If you want to show qr on fly
+# Or if you want to show qr on fly
 ```
 import qrcode
 qr = qrcode.QRCode(
